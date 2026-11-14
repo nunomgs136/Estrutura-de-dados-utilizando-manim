@@ -1,7 +1,7 @@
 """Aula completa: manim -pqh aula_listas.py AulaListas"""
 from dataclasses import dataclass
 from typing import Optional
-
+from manim import *
 @dataclass(eq=False)
 class No:
     valor: int
@@ -567,7 +567,7 @@ CODIGO["estrutura"] = [
 
 class AulaListas(ListaOperacoesC):
     """Teoria, nove operacoes e exercicio cumulativo no mesmo video."""
-    TEMPO = 0.75
+    TEMPO = 1.0
 
     def configurar(self):
         self.camera.background_color = self.FUNDO
