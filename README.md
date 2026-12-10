@@ -111,7 +111,7 @@ Além do desenvolvimento das animações, o projeto contemplou sua aplicação n
 
 ## Autoria
 
-**Desenvolvimento:** [Nuno](https://github.com/nunomgs136)
+**Desenvolvimento:** [Nuno Martins Guilhermino da Silva](https://github.com/nunomgs136)
 
 **Orientador:** Prof. Dr. Rafael Gomes Alves
 
